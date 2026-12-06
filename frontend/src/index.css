@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sahulat-brown: #352014;
+  --color-sahulat-cream: #fff1e1;
+  --color-sahulat-gold: #e9b96f;
+  --color-sahulat-peach: #f8e4cf;
+  --color-sahulat-text: #392b24;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #fff1e1;
+  color: #392b24;
+  font-family: Inter, Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
